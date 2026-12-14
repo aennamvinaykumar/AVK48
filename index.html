@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Aennam Vinay Kumar — AI/ML builder and technical content creator exploring Python, machine learning, LLMs and RAG.">
+  <meta property="og:title" content="Aennam Vinay Kumar | AI/ML Engineer">
+  <meta property="og:description" content="Building practical AI applications and making complex technology easier to understand.">
+  <meta property="og:type" content="website">
+  <title>Aennam Vinay Kumar | AI/ML Engineer & Technical Creator</title>
+  <style>
+    :root{--bg:#f7f8fc;--surface:#fff;--ink:#172033;--muted:#667085;--line:#e7eaf1;--accent:#5b5ce2;--accent2:#0f9b8e;--soft:#eeefff;--shadow:0 18px 50px rgba(24,32,55,.07);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #a5a6ff;outline-offset:3px}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(247,248,252,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(231,234,241,.8)}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:-.04em;font-size:1.12rem}.brand span{color:var(--accent)}
+    .links{display:flex;gap:24px;align-items:center;color:#596174;font-size:.9rem}.links a:hover{color:var(--accent)}.menu{display:none;border:0;background:none;font-size:1.4rem}
+    .hero{padding:94px 0 72px;display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #dfe1ff;border-radius:99px;background:var(--soft);color:#4546b8;font-size:.8rem;font-weight:750;letter-spacing:.02em}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 4px #d9f5ef}
+    h1{font-size:clamp(2.8rem,6vw,5.1rem);line-height:1.03;letter-spacing:-.065em;margin:24px 0 18px;max-width:760px}
+    .gradient{background:linear-gradient(100deg,#5557dc,#0e9b8e);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.15rem;color:var(--muted);max-width:650px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;font-weight:750;font-size:.92rem;border:1px solid var(--line);background:var(--surface);transition:.2s}.btn.primary{background:var(--ink);color:white;border-color:var(--ink)}.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+    .hero-card{background:linear-gradient(145deg,#fff,#f0f1ff);border:1px solid #e4e6f5;border-radius:28px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .hero-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#dfe0ff;right:-75px;top:-80px;opacity:.7}
+    .monogram{width:72px;height:72px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,#595be0,#0c9b8d);color:white;font-size:1.5rem;font-weight:900;letter-spacing:-.06em;position:relative;z-index:1}
+    .hero-card h2{font-size:1.2rem;margin:22px 0 4px;letter-spacing:-.03em}.hero-card p{margin:0;color:var(--muted);font-size:.92rem}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{font-size:.77rem;padding:6px 10px;background:white;border:1px solid var(--line);border-radius:99px;color:#535c70}
+    section{padding:70px 0}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.kicker{text-transform:uppercase;letter-spacing:.14em;color:var(--accent);font-size:.72rem;font-weight:850}
+    h2.section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.055em;margin:8px 0 0}.section-note{max-width:450px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel,.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 8px 28px rgba(24,32,55,.035)}
+    .panel p{color:var(--muted);margin:0 0 14px}.panel p:last-child{margin-bottom:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:16px;background:#f8f9fd;border-radius:15px}.fact b{display:block;font-size:.95rem}.fact span{font-size:.82rem;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.card-top{display:flex;justify-content:space-between;gap:14px;align-items:start}.icon{width:44px;height:44px;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:1.2rem}.tag{font-size:.72rem;color:#4f50bd;background:#f0f0ff;border-radius:99px;padding:5px 9px;font-weight:750}
+    .card h3{margin:18px 0 7px;font-size:1.16rem;letter-spacing:-.025em}.card p{margin:0;color:var(--muted);font-size:.92rem}.stack{font-size:.78rem;color:#626b7d;margin-top:16px}.card-link{display:inline-block;margin-top:18px;color:var(--accent);font-weight:800;font-size:.88rem}
+    .creator{background:#171c32;color:white;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:30px;overflow:hidden;position:relative}.creator:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-100px;bottom:-190px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}
+    .creator .kicker{color:#a9aaff}.creator h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.05em;margin:10px 0 14px}.creator p{color:#c3c8d7;margin:0}.creator .btn{position:relative;z-index:1;margin-top:22px;border-color:#41475e;background:#252b44;color:white}
+    .content-list{display:grid;gap:12px;position:relative;z-index:1}.content-item{padding:16px 18px;border:1px solid #3a4057;background:rgba(255,255,255,.04);border-radius:15px}.content-item b{display:block;color:#fff}.content-item span{color:#b9c0d2;font-size:.84rem}
+    .timeline{display:grid;gap:14px}.role{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.role:last-child{border-bottom:0}.role time{font-size:.82rem;color:var(--accent);font-weight:800}.role h3{margin:0 0 5px;font-size:1.08rem}.role p{margin:0;color:var(--muted);font-size:.92rem}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}.skill b{display:block;margin-bottom:7px}.skill span{font-size:.86rem;color:var(--muted)}
+    .contact{background:linear-gradient(135deg,#eeefff,#eaf8f5);border:1px solid #e1e5f3;border-radius:26px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.05em;line-height:1.1;margin:0 0 8px}.contact p{margin:0;color:var(--muted)}
+    footer{padding:32px 0 44px;color:var(--muted);font-size:.84rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px;gap:30px}.hero-card{max-width:500px}.section-head{display:block}.section-note{margin-top:12px}.creator{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.about-grid,.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.role{grid-template-columns:1fr;gap:4px}.contact{display:block}.contact .btn{margin-top:18px}.skill-grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1100px)}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="#home">AVK<span>.</span></a>
+      <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#creator">Content</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Building, learning, and sharing</span>
+        <h1>Hi, I'm <span class="gradient">Vinay Kumar.</span></h1>
+        <p class="lead">AI/ML builder and technical content creator exploring how useful products are made — from Python and machine learning to LLM applications and Retrieval-Augmented Generation.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my work ↗</a>
+          <a class="btn" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <div class="monogram">AVK</div>
+        <h2>AI Engineer in progress</h2>
+        <p>B.Tech student · Vaagdevi Engineering College, Telangana, India</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">Technical storytelling</span></div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">01 / About</div><h2 class="section-title">Engineering mindset.<br>Creator's curiosity.</h2></div><p class="section-note">I learn by building projects, testing ideas, and explaining what I learn in a way that other people can understand.</p></div>
+        <div class="about-grid">
+          <article class="panel">
+            <p>I'm Aennam Vinay Kumar, a B.Tech student at Vaagdevi Engineering College with a growing focus on AI engineering, machine learning, and LLM-powered applications.</p>
+            <p>I'm interested in the practical side of AI: preparing data, building dependable workflows, connecting models to applications, and evaluating whether a system actually works.</p>
+            <p>Alongside engineering, I create short-form educational content around AI and technology. Creating content pushes me to understand concepts clearly before I explain them.</p>
+          </article>
+          <div class="panel facts">
+            <div class="fact"><b>AI / ML</b><span>Applied learning & projects</span></div>
+            <div class="fact"><b>LLM apps</b><span>RAG and retrieval workflows</span></div>
+            <div class="fact"><b>Content</b><span>Technical reels & explainers</span></div>
+            <div class="fact"><b>Leadership</b><span>IEEE student community</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">02 / Selected work</div><h2 class="section-title">Projects built to learn<br>by doing.</h2></div><p class="section-note">A selection of Python, machine learning, data, and AI application work. Open the repositories for implementation details.</p></div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-top"><div class="icon">🧠</div><span class="tag">AI application</span></div>
+            <h3>Tata Play Retention & Support Copilot</h3>
+            <p>A capstone project using synthetic subscriber, recharge, ticket, plan, and policy data to build a workflow for data auditing, churn analysis, support-ticket classification, policy retrieval, and retention briefs.</p>
+            <div class="stack">Python · SQLite · Machine Learning · Retrieval · Data validation</div>
+            <a class="card-link" href="https://github.com/aennamvinaykumar/tataplay-retention-support-copilot" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><div class="icon">🔎</div><span class="tag">Search app</span></div>
+            <h3>FAQ Knowledge Base</h3>
+            <p>A lightweight Streamlit application that searches and ranks FAQ entries using keyword matching, with category filters and result statistics.</p>
+            <div class="stack">Python · Streamlit · Search ranking · OpenRouter utility</div>
+            <a class="card-link" href="https://github.com/aennamvinaykumar/faq-knowledge-base" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><div class="icon">🌶️</div><span class="tag">Computer vision / ML</span></div>
+            <h3>Chili Pepper Image Classification</h3>
+            <p>An image-classification workflow using texture and statistical features, with experiments across multiple classifiers and an XGBoost model selected for prediction.</p>
+            <div class="stack">Python · OpenCV · GLCM · scikit-learn · XGBoost</div>
+            <a class="card-link" href="https://github.com/aennamvinaykumar/IOMP" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><div class="icon">📊</div><span class="tag">Python automation</span></div>
+            <h3>Attendance Tracker</h3>
+            <p>A modular attendance-management pipeline for logging records, calculating attendance percentages, identifying shortages, and exporting reports and charts.</p>
+            <div class="stack">Python · Pandas · SQLite / CSV · Matplotlib</div>
+            <a class="card-link" href="https://github.com/aennamvinaykumar/attendance-tracker-python" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="creator">
+      <div class="wrap">
+        <div class="creator">
+          <div>
+            <div class="kicker">03 / Content creation</div>
+            <h2>Making complex tech easier to understand.</h2>
+            <p>I create short-form educational content focused on AI, machine learning, and the ideas behind modern language models. My workflow combines researching a concept, writing a clear script, shaping the explanation, and preparing platform-specific captions and keywords.</p>
+            <a class="btn" href="https://www.instagram.com/vkverses1/" target="_blank" rel="noreferrer">View Instagram @Vkverses1 ↗</a>
+          </div>
+          <div class="content-list">
+            <div class="content-item"><b>AI / ML explainers</b><span>Breaking down technical ideas into beginner-friendly short videos.</span></div>
+            <div class="content-item"><b>Topics explored</b><span>Tokens & embeddings, transformers, attention, and self-attention.</span></div>
+            <div class="content-item"><b>Script development</b><span>Hooks, analogies, examples, and concise educational storytelling.</span></div>
+            <div class="content-item"><b>Publishing support</b><span>Editing direction, Instagram and YouTube Shorts captions, and SEO keywords.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">04 / Leadership & experience</div><h2 class="section-title">Organizing people.<br>Sharing ideas.</h2></div><p class="section-note">Experience beyond code — coordinating communities, communicating ideas, and contributing to technical events.</p></div>
+        <div class="panel timeline">
+          <div class="role"><time>Aug 2025 – Present</time><div><h3>Chairperson — IEEE VEC Student Branch</h3><p>Contribute to student-branch leadership, event planning, coordination, and technical community activities at Vaagdevi Engineering College.</p></div></div>
+          <div class="role"><time>Ongoing</time><div><h3>Technical Content Creator — @Vkverses1</h3><p>Develop short-form educational content on AI and machine learning, including topic research, scripting, explanation design, and platform-specific publishing copy.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker">05 / Toolkit</div><h2 class="section-title">Tools and areas<br>I'm working with.</h2></div><p class="section-note">A practical snapshot of my current learning and project toolkit — not a claim of mastery in every area.</p></div>
+        <div class="skill-grid">
+          <div class="skill"><b>Programming & data</b><span>Python, SQL, Pandas, NumPy, Matplotlib</span></div>
+          <div class="skill"><b>Machine learning</b><span>scikit-learn, classification, feature engineering, model evaluation</span></div>
+          <div class="skill"><b>LLM engineering</b><span>LLM APIs, prompt design, RAG fundamentals, embeddings</span></div>
+          <div class="skill"><b>Retrieval tools</b><span>LangChain, FAISS, ChromaDB — learning and experimentation</span></div>
+          <div class="skill"><b>Development</b><span>Git, GitHub, Streamlit, Jupyter, Google Colab</span></div>
+          <div class="skill"><b>Communication</b><span>Technical scripting, short-form storytelling, event coordination</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><h2>Let's build and learn.</h2><p>Open to meaningful conversations, collaboration, feedback, and AI/ML opportunities.</p></div>
+          <div class="actions">
+            <a class="btn primary" href="https://www.linkedin.com/in/aennamvinaykumar" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/aennamvinaykumar" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Aennam Vinay Kumar</span><span>Built with HTML & CSS · Hosted with GitHub Pages</span></footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const menu = document.querySelector(".menu");
+    const links = document.querySelector(".links");
+    menu.addEventListener("click", () => {
+      const open = links.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
+    });
+    links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      links.classList.remove("open");
+      menu.setAttribute("aria-expanded", "false");
+    }));
+  </script>
+</body>
+</html>
